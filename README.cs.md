@@ -69,7 +69,7 @@ S tokenem zacházejte jako s heslem. Nedávejte ho do chatu, e-mailu ani veřejn
 
 Potřebujete [Node.js](https://nodejs.org) 18 nebo novější.
 
-1. V Claude Desktop otevřete Settings → Developer → Edit Config.
+1. V Claude Desktop otevřete Settings → Desktop app → Extensions → Edit Config.
 2. Zkopírované nastavení vložte do souboru `claude_desktop_config.json` a soubor uložte. Pokud v něm už máte jiné servery, nechte je tam a `brainpeach` přidejte k nim.
 3. Claude Desktop úplně ukončete a znovu spusťte.
 

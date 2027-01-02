@@ -71,7 +71,7 @@ Treat the token like a password. Do not put it in a chat, an e-mail or a public 
 
 You need [Node.js](https://nodejs.org) 18 or newer.
 
-1. In Claude Desktop open Settings → Developer → Edit Config.
+1. In Claude Desktop open Settings → Desktop app → Extensions → Edit Config.
 2. Paste the setup you copied into `claude_desktop_config.json` and save the file. If the file already lists other servers, keep them and add `brainpeach` next to them.
 3. Quit Claude Desktop completely and start it again.
 
